@@ -2,6 +2,8 @@ import { getGallery } from '@/sanity/sanity-utils'
 import Image from 'next/image'
 import Link from 'next/link'
 
+export const revalidate = 60 // revalidate every 60 seconds
+
 type GalleryDocument = {
   _id: string
   title?: string
