@@ -32,6 +32,7 @@ async function gallery() {
     <div>
       <h2 className='text-2xl font-bold text-center'>Gallery page</h2>
       <Link href="/" className='text-blue-500 hover:text-blue-700 underline text-center block'>Back to home</Link>
+      <div className='gallery-image-container'>
       {images.map((image: GalleryImage) => {
         const url = image.asset?.url
         const w = image.asset?.metadata?.dimensions?.width
@@ -45,9 +46,11 @@ async function gallery() {
             alt={image.alt ?? ''}
             width={w}
             height={h}
+            
           />
         )
       })}
+      </div>
     </div>
   )
 }
